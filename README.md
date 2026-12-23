@@ -403,6 +403,8 @@ Calendar::create()
     ...
 ```
 
+A timezone you add manually replaces the automatically generated component for the same timezone. The other timezones used within your calendar are still added automatically.
+
 More on these timezones later.
 
 #### Alerts
